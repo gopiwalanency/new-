@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Website - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">Portfolio</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#work" class="nav-link">Work</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="nav-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Project Detail Section -->
+    <section class="project-detail">
+        <div class="container">
+            <div class="project-header animate-on-scroll">
+                <a href="index.html#work" class="back-link">
+                    <i class="fas fa-arrow-left"></i> Back to Projects
+                </a>
+                <h1 class="project-title">Portfolio Website</h1>
+                <div class="project-meta">
+                    <span class="project-category">Web Design</span>
+                    <span class="project-date">2024</span>
+                </div>
+            </div>
+
+            <div class="project-content">
+                <div class="project-image-section animate-on-scroll">
+                    <img src="https://via.placeholder.com/1200x600" alt="Portfolio Website" class="project-main-image">
+                </div>
+
+                <div class="project-info-grid">
+                    <div class="project-description animate-on-scroll">
+                        <h2>Project Overview</h2>
+                        <p>
+                            A beautiful portfolio website with smooth animations, responsive design, and optimized 
+                            performance for showcasing creative work. This project demonstrates frontend development 
+                            skills with focus on user experience and modern design principles.
+                        </p>
+                        <p>
+                            The website features smooth scrolling animations, interactive elements, and a clean 
+                            design that highlights the content. Built with performance in mind, achieving fast load 
+                            times and smooth interactions across all devices.
+                        </p>
+                    </div>
+
+                    <div class="project-features animate-on-scroll">
+                        <h2>Key Features</h2>
+                        <ul>
+                            <li>Smooth scroll animations</li>
+                            <li>Interactive project galleries</li>
+                            <li>Contact form with validation</li>
+                            <li>Responsive design</li>
+                            <li>Performance optimization</li>
+                            <li>SEO friendly</li>
+                            <li>Accessibility features</li>
+                            <li>Cross-browser compatibility</li>
+                        </ul>
+                    </div>
+
+                    <div class="project-technologies animate-on-scroll">
+                        <h2>Technologies Used</h2>
+                        <div class="tech-stack">
+                            <span class="skill-tag">HTML5</span>
+                            <span class="skill-tag">CSS3</span>
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">GSAP</span>
+                            <span class="skill-tag">Intersection Observer</span>
+                            <span class="skill-tag">CSS Grid</span>
+                            <span class="skill-tag">Flexbox</span>
+                        </div>
+                    </div>
+
+                    <div class="project-challenges animate-on-scroll">
+                        <h2>Challenges & Solutions</h2>
+                        <p>
+                            Creating smooth animations that perform well across all devices was challenging. Used 
+                            GSAP for high-performance animations and implemented intersection observer for efficient 
+                            scroll-triggered animations.
+                        </p>
+                        <p>
+                            Another challenge was optimizing the website for performance while maintaining rich 
+                            visual effects. Implemented lazy loading, image optimization, and code splitting to 
+                            achieve fast load times.
+                        </p>
+                    </div>
+
+                    <div class="project-results animate-on-scroll">
+                        <h2>Results</h2>
+                        <div class="results-grid">
+                            <div class="result-item">
+                                <h3>98</h3>
+                                <p>Performance Score</p>
+                            </div>
+                            <div class="result-item">
+                                <h3>1.8s</h3>
+                                <p>Load Time</p>
+                            </div>
+                            <div class="result-item">
+                                <h3>100%</h3>
+                                <p>Mobile Responsive</p>
+                            </div>
+                            <div class="result-item">
+                                <h3>A+</h3>
+                                <p>Accessibility Rating</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-links animate-on-scroll">
+                    <a href="https://example.com" target="_blank" class="btn btn-primary">
+                        <i class="fas fa-external-link-alt"></i> Live Demo
+                    </a>
+                    <a href="https://github.com" target="_blank" class="btn btn-secondary">
+                        <i class="fab fa-github"></i> View Code
+                    </a>
+                </div>
+
+                <div class="project-navigation animate-on-scroll">
+                    <a href="project4.html" class="nav-link prev">
+                        <i class="fas fa-arrow-left"></i>
+                        <span>Previous Project</span>
+                    </a>
+                    <a href="project6.html" class="nav-link next">
+                        <span>Next Project</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Your Name. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

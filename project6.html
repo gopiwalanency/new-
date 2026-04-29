@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Platform - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">Portfolio</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#work" class="nav-link">Work</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="nav-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Project Detail Section -->
+    <section class="project-detail">
+        <div class="container">
+            <div class="project-header animate-on-scroll">
+                <a href="index.html#work" class="back-link">
+                    <i class="fas fa-arrow-left"></i> Back to Projects
+                </a>
+                <h1 class="project-title">Blog Platform</h1>
+                <div class="project-meta">
+                    <span class="project-category">Web Application</span>
+                    <span class="project-date">2024</span>
+                </div>
+            </div>
+
+            <div class="project-content">
+                <div class="project-image-section animate-on-scroll">
+                    <img src="https://via.placeholder.com/1200x600" alt="Blog Platform" class="project-main-image">
+                </div>
+
+                <div class="project-info-grid">
+                    <div class="project-description animate-on-scroll">
+                        <h2>Project Overview</h2>
+                        <p>
+                            A full-featured blogging platform with markdown support, comment system, and SEO optimization 
+                            for content creators. This project demonstrates full-stack development with focus on 
+                            content management and user engagement.
+                        </p>
+                        <p>
+                            The platform includes features like rich text editing, markdown support, categorization, 
+                            user profiles, and advanced SEO capabilities. Built with modern technologies to ensure 
+                            scalability and performance for growing communities.
+                        </p>
+                    </div>
+
+                    <div class="project-features animate-on-scroll">
+                        <h2>Key Features</h2>
+                        <ul>
+                            <li>Markdown editor with live preview</li>
+                            <li>Comment system with threading</li>
+                            <li>SEO optimization</li>
+                            <li>User authentication and profiles</li>
+                            <li>Content categorization</li>
+                            <li>Search functionality</li>
+                            <li>Social sharing</li>
+                            <li>Analytics dashboard</li>
+                        </ul>
+                    </div>
+
+                    <div class="project-technologies animate-on-scroll">
+                        <h2>Technologies Used</h2>
+                        <div class="tech-stack">
+                            <span class="skill-tag">Next.js</span>
+                            <span class="skill-tag">TypeScript</span>
+                            <span class="skill-tag">Prisma</span>
+                            <span class="skill-tag">MySQL</span>
+                            <span class="skill-tag">Tailwind CSS</span>
+                            <span class="skill-tag">NextAuth</span>
+                            <span class="skill-tag">Vercel</span>
+                        </div>
+                    </div>
+
+                    <div class="project-challenges animate-on-scroll">
+                        <h2>Challenges & Solutions</h2>
+                        <p>
+                            Implementing a fast and reliable markdown editor with live preview was challenging. 
+                            Used a combination of client-side parsing and server-side rendering to provide instant 
+                            feedback while ensuring security and performance.
+                        </p>
+                        <p>
+                            Another challenge was optimizing the platform for SEO while maintaining dynamic content. 
+                            Implemented server-side rendering with Next.js and structured data to ensure optimal 
+                            search engine visibility.
+                        </p>
+                    </div>
+
+                    <div class="project-results animate-on-scroll">
+                        <h2>Results</h2>
+                        <div class="results-grid">
+                            <div class="result-item">
+                                <h3>1000+</h3>
+                                <p>Published Articles</p>
+                            </div>
+                            <div class="result-item">
+                                <h3>95%</h3>
+                                <p>SEO Score</p>
+                            </div>
+                            <div class="result-item">
+                                <h3>200+</h3>
+                                <p>Active Writers</p>
+                            </div>
+                            <div class="result-item">
+                                <h3>4.8/5</h3>
+                                <p>User Rating</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-links animate-on-scroll">
+                    <a href="https://example.com" target="_blank" class="btn btn-primary">
+                        <i class="fas fa-external-link-alt"></i> Live Demo
+                    </a>
+                    <a href="https://github.com" target="_blank" class="btn btn-secondary">
+                        <i class="fab fa-github"></i> View Code
+                    </a>
+                </div>
+
+                <div class="project-navigation animate-on-scroll">
+                    <a href="project5.html" class="nav-link prev">
+                        <i class="fas fa-arrow-left"></i>
+                        <span>Previous Project</span>
+                    </a>
+                    <a href="project1.html" class="nav-link next">
+                        <span>Next Project</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Your Name. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

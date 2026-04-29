@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">Portfolio</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#work" class="nav-link">Work</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="nav-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Project Detail Section -->
+    <section class="project-detail">
+        <div class="container">
+            <div class="project-header animate-on-scroll">
+                <a href="index.html#work" class="back-link">
+                    <i class="fas fa-arrow-left"></i> Back to Projects
+                </a>
+                <h1 class="project-title">Weather Dashboard</h1>
+                <div class="project-meta">
+                    <span class="project-category">Web Application</span>
+                    <span class="project-date">2024</span>
+                </div>
+            </div>
+
+            <div class="project-content">
+                <div class="project-image-section animate-on-scroll">
+                    <img src="https://via.placeholder.com/1200x600" alt="Weather Dashboard" class="project-main-image">
+                </div>
+
+                <div class="project-info-grid">
+                    <div class="project-description animate-on-scroll">
+                        <h2>Project Overview</h2>
+                        <p>
+                            A responsive weather dashboard that provides real-time weather data, forecasts, and 
+                            interactive weather maps for multiple locations. This project demonstrates API integration 
+                            and data visualization skills with a focus on user experience.
+                        </p>
+                        <p>
+                            The dashboard features current weather conditions, 7-day forecasts, interactive maps, 
+                            and historical weather data. Users can save multiple locations and receive weather alerts 
+                            for severe weather conditions in their areas.
+                        </p>
+                    </div>
+
+                    <div class="project-features animate-on-scroll">
+                        <h2>Key Features</h2>
+                        <ul>
+                            <li>Real-time weather data</li>
+                            <li>7-day weather forecasts</li>
+                            <li>Interactive weather maps</li>
+                            <li>Multiple location support</li>
+                            <li>Weather alerts and notifications</li>
+                            <li>Historical weather data</li>
+                            <li>Responsive design</li>
+                            <li>Geolocation support</li>
+                        </ul>
+                    </div>
+
+                    <div class="project-technologies animate-on-scroll">
+                        <h2>Technologies Used</h2>
+                        <div class="tech-stack">
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">Weather API</span>
+                            <span class="skill-tag">Chart.js</span>
+                            <span class="skill-tag">CSS3</span>
+                            <span class="skill-tag">Leaflet.js</span>
+                            <span class="skill-tag">Local Storage</span>
+                        </div>
+                    </div>
+
+                    <div class="project-challenges animate-on-scroll">
+                        <h2>Challenges & Solutions</h2>
+                        <p>
+                            One challenge was handling API rate limits and caching weather data to provide a smooth 
+                            user experience. Implemented intelligent caching with local storage and fallback mechanisms 
+                            when API limits are reached.
+                        </p>
+                        <p>
+                            Another challenge was creating interactive weather maps that perform well across devices. 
+                            Used Leaflet.js with optimized tile loading and implemented lazy loading for map features 
+                            to ensure smooth performance.
+                        </p>
+                    </div>
+
+                    <div class="project-results animate-on-scroll">
+                        <h2>Results</h2>
+                        <div class="results-grid">
+                            <div class="result-item">
+                                <h3>10K+</h3>
+                                <p>Daily Users</p>
+                            </div>
+                            <div class="result-item">
+                                <h3>500ms</h3>
+                                <p>Average Load Time</p>
+                            </div>
+                            <div class="result-item">
+                                <h3>50+</h3>
+                                <p>Supported Locations</p>
+                            </div>
+                            <div class="result-item">
+                                <h3>4.6/5</h3>
+                                <p>User Rating</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-links animate-on-scroll">
+                    <a href="https://example.com" target="_blank" class="btn btn-primary">
+                        <i class="fas fa-external-link-alt"></i> Live Demo
+                    </a>
+                    <a href="https://github.com" target="_blank" class="btn btn-secondary">
+                        <i class="fab fa-github"></i> View Code
+                    </a>
+                </div>
+
+                <div class="project-navigation animate-on-scroll">
+                    <a href="project2.html" class="nav-link prev">
+                        <i class="fas fa-arrow-left"></i>
+                        <span>Previous Project</span>
+                    </a>
+                    <a href="project4.html" class="nav-link next">
+                        <span>Next Project</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Your Name. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
